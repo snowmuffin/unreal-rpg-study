@@ -1,0 +1,34 @@
+# Unreal Engine 5 generated files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# Large asset files (keep locally only)
+*.uasset
+*.umap
+*.uproject
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.vcxproj*
+*.sdf
+*.opensdf
+
+# macOS
+.DS_Store
+*.swp
+
+# Compiled / temp
+*.o
+*.obj
+*.pdb
+*.lib
+*.dll
+*.exe
+*.app
